@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxCommerce | Premium Mağaza</title>
+    <!-- Font Awesome (İkonlar üçün) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Naviqasiya Paneli -->
+    <header class="navbar">
+        <div class="logo">Lux<span>Commerce</span></div>
+        
+        <nav class="nav-links" id="navLinks">
+            <a href="#" class="active">Ana Səhifə</a>
+            <a href="#">Kataloq</a>
+            <a href="#">Yeni Gələnlər</a>
+            <a href="#">Haqqımızda</a>
+        </nav>
+
+        <div class="nav-icons">
+            <div class="search-box">
+                <input type="text" placeholder="Axtar...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="icon-item">
+                <i class="fa-solid fa-heart"></i>
+                <span class="badge">0</span>
+            </div>
+            <div class="icon-item" id="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge" id="cart-count">0</span>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Gələcəyin <span>Trendlərini</span> Bu Gün Alın</h1>
+            <p>Eksklüziv kolleksiyalar və 50%-ə qədər endirim fürsətlərini qaçırmayın.</p>
+            <a href="#shop" class="btn-primary">İndi Kəşf Et</a>
+        </div>
+    </section>
+
+    <!-- Kateqoriyalar -->
+    <section class="categories">
+        <div class="section-title">
+            <h2>Kateqoriyalar</h2>
+        </div>
+        <div class="category-grid">
+            <div class="cat-card">
+                <i class="fa-solid fa-laptop"></i>
+                <span>Elektronika</span>
+            </div>
+            <div class="cat-card">
+                <i class="fa-solid fa-shirt"></i>
+                <span>Dəb</span>
+            </div>
+            <div class="cat-card">
+                <i class="fa-solid fa-couch"></i>
+                <span>Ev</span>
+            </div>
+            <div class="cat-card">
+                <i class="fa-solid fa-dumbbell"></i>
+                <span>İdman</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Məhsullar Bölməsi -->
+    <section class="products" id="shop">
+        <div class="section-title">
+            <h2>Önə Çıxan Məhsullar</h2>
+        </div>
+        <div class="product-grid">
+            <!-- Məhsul 1 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=500" alt="Product">
+                    <div class="overlay">
+                        <button class="add-to-cart" onclick="addToCart()">Səbətə At</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Smart Watch Pro</h3>
+                    <p class="price">249.00 ₼</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Məhsul 2 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=500" alt="Product">
+                    <div class="overlay">
+                        <button class="add-to-cart" onclick="addToCart()">Səbətə At</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Premium Qulaqlıq</h3>
+                    <p class="price">120.00 ₼</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Məhsul 3 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=500" alt="Product">
+                    <div class="overlay">
+                        <button class="add-to-cart" onclick="addToCart()">Səbətə At</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Nike Air Max</h3>
+                    <p class="price">185.00 ₼</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Məhsul 4 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1526170315870-ef51865e35a3?q=80&w=500" alt="Product">
+                    <div class="overlay">
+                        <button class="add-to-cart" onclick="addToCart()">Səbətə At</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Retro Kamera</h3>
+                    <p class="price">450.00 ₼</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>LuxCommerce</h3>
+                <p>Ən son texnologiya və dəb trendləri bir ünvanda.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Kömək</h4>
+                <ul>
+                    <li><a href="#">Çatdırılma</a></li>
+                    <li><a href="#">Geri qaytarma</a></li>
+                    <li><a href="#">Ödəniş üsulları</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Bizi İzləyin</h4>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
